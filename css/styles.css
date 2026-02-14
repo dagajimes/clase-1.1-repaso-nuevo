@@ -1,0 +1,11 @@
+.bg-gris{
+    background-color: #B0B0B0
+}
+
+body{
+    display: grid;
+    grid-template-rows: auto 1;
+    min-height: 110vh;
+
+
+}
